@@ -1,0 +1,67 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Daily Insights 每日資訊 | YUDY Holding Limited</title>
+<link rel="icon" href="logo.png">
+
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@600;700&amp;display=swap" rel="stylesheet">
+<style>
+body{margin:0;background:#FBFAF7}
+a{color:#3D5E54}a:hover{color:#2A4139}
+</style>
+
+</head>
+<body>
+
+<div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #1F2A27; background: #FBFAF7; min-height: 100vh">
+
+<header style="background: #FFFFFF; border-bottom: 1px solid #E4E1DA">
+<div style="max-width: 1000px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
+<a href="index.html" aria-label="YUDY home" style="display: flex"><img src="logo.png" alt="YUDY" style="height: 44px; width: auto"></a>
+<a href="index.html" style="color: #33403C; text-decoration: none; font-size: 15px; padding: 10px 0">← Home 首頁</a>
+</div>
+</header>
+
+<section style="background: #FFFFFF; border-bottom: 1px solid #E4E1DA">
+<div style="max-width: 1000px; margin: 0 auto; padding: 72px 32px 56px; display: flex; flex-direction: column; gap: 16px">
+<div style="font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: #8A5E34; font-weight: 600">Daily Insights · 每日資訊</div>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif TC', serif; font-weight: 700; font-size: clamp(36px, 5vw, 56px); line-height: 1.1; color: #3D5E54">Aluminium &amp; recycling market notes</h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4A5551; max-width: 680px">鋁市與再生資源每日重點整理。Daily notes on aluminium prices, scrap markets and shipping, prepared by YUDY.</p>
+</div>
+</section>
+
+<section>
+<div style="max-width: 1000px; margin: 0 auto; padding: 48px 32px 96px; display: flex; flex-direction: column; gap: 0">
+<div id="empty" style="display:none;border: 1px dashed #C9C4B8; border-radius: 6px; padding: 40px; text-align: center; color: #6B7470; font-size: 16px">First issue coming soon · 第一篇即將上線</div>
+<div id="posts"></div>
+</div>
+</section>
+
+<footer style="background: #1F2A27; color: #C9CFCC">
+<div style="max-width: 1000px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px">
+<div><span style="color: #FFFFFF; font-weight: 600">YUDY HOLDING LIMITED</span> · 宇鏑有限公司</div>
+<div>© 2026 YUDY HOLDING LIMITED</div>
+</div>
+</footer>
+
+</div>
+
+<script>
+const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+fetch('insights.json',{cache:'no-store'}).then(r=>r.json()).then(list=>{
+  list=list.filter(p=>/^https?:\/\//.test(p.url)).sort((a,b)=>b.date.localeCompare(a.date));
+  if(!list.length){document.getElementById('empty').style.display='block';return}
+  document.getElementById('posts').innerHTML=list.map(p=>`<article style="border-bottom: 1px solid #E4E1DA; padding: 28px 0; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: baseline">
+<div style="flex: 0 0 120px; font-size: 14px; font-weight: 600; color: #8A5E34">${esc(p.date)}</div>
+<div style="flex: 999 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
+<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4"><a href="${esc(p.url)}" target="_blank" rel="noopener" style="color: #1F2A27; text-decoration: none">${esc(p.title)}</a></h2>
+<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #4A5551">${esc(p.summary)}</p>
+<a href="${esc(p.url)}" target="_blank" rel="noopener" style="font-size: 14px; font-weight: 600; color: #3D5E54">Read more 閱讀全文 →</a>
+</div>
+</article>`).join('');
+}).catch(()=>document.getElementById('empty').style.display='block');
+</script>
+</body>
+</html>
