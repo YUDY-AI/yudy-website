@@ -1,67 +1,107 @@
 <!doctype html>
-<html lang="en">
+<html lang="zh-Hant">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Daily Insights 每日資訊 | YUDY Holding Limited</title>
+<meta name="description" content="YUDY daily aluminium and copper market report (PDF), published each morning before 9:00 Taipei time.">
 <link rel="icon" href="logo.png">
-
-<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Inter:wght@400;500;600&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@600;700&amp;display=swap" rel="stylesheet">
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&amp;family=Inter:wght@400;500;600;700&amp;family=Noto+Sans+TC:wght@400;500;700&amp;family=Noto+Serif+TC:wght@600;700&amp;display=swap" rel="stylesheet">
 <style>
 body{margin:0;background:#FBFAF7}
 a{color:#3D5E54}a:hover{color:#2A4139}
+.row{display:flex;align-items:center;gap:20px;padding:20px 4px;border-bottom:1px solid #E4E1DA;text-decoration:none;color:#1F2A27}
+.row:hover{background:#F6F3EC}
+.month{font-size:13px;font-weight:600;letter-spacing:.12em;color:#8A5E34;padding:28px 0 10px;border-bottom:2px solid #3D5E54}
+.month:first-child{padding-top:0}
+@media (max-width:600px){.row{gap:12px}.pdfbtn{display:none}}
 </style>
-
 </head>
 <body>
-
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #1F2A27; background: #FBFAF7; min-height: 100vh">
 
 <header style="background: #FFFFFF; border-bottom: 1px solid #E4E1DA">
 <div style="max-width: 1000px; margin: 0 auto; padding: 18px 32px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 16px">
 <a href="index.html" aria-label="YUDY home" style="display: flex"><img src="logo.png" alt="YUDY" style="height: 44px; width: auto"></a>
-<a href="index.html" style="color: #33403C; text-decoration: none; font-size: 15px; padding: 10px 0">← Home 首頁</a>
+<div style="display: flex; flex-wrap: wrap; align-items: center; gap: 24px">
+<a href="index.html" style="color: #33403C; text-decoration: none; font-size: 15px; padding: 10px 0" data-t="home"></a>
+<div style="display: flex; border: 1px solid #C9C4B8; border-radius: 999px; overflow: hidden">
+<button id="btnEn" style="border: 0; padding: 10px 16px; min-height: 40px; font: 500 13px Inter, sans-serif; cursor: pointer; background:#fff;color:#3D5E54">EN</button>
+<button id="btnZh" style="border: 0; padding: 10px 16px; min-height: 40px; font: 500 13px 'Noto Sans TC', sans-serif; cursor: pointer; background:#fff;color:#3D5E54">繁中</button>
+</div>
+</div>
 </div>
 </header>
 
 <section style="background: #FFFFFF; border-bottom: 1px solid #E4E1DA">
-<div style="max-width: 1000px; margin: 0 auto; padding: 72px 32px 56px; display: flex; flex-direction: column; gap: 16px">
-<div style="font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: #8A5E34; font-weight: 600">Daily Insights · 每日資訊</div>
-<h1 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif TC', serif; font-weight: 700; font-size: clamp(36px, 5vw, 56px); line-height: 1.1; color: #3D5E54">Aluminium &amp; recycling market notes</h1>
-<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4A5551; max-width: 680px">鋁市與再生資源每日重點整理。Daily notes on aluminium prices, scrap markets and shipping, prepared by YUDY.</p>
+<div style="max-width: 1000px; margin: 0 auto; padding: 64px 32px 48px; display: flex; flex-direction: column; gap: 14px">
+<div style="font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: #8A5E34; font-weight: 600" data-t="eyebrow"></div>
+<h1 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif TC', serif; font-weight: 700; font-size: clamp(34px, 5vw, 52px); line-height: 1.1; color: #3D5E54" data-t="title"></h1>
+<p style="margin: 0; font-size: 17px; line-height: 1.7; color: #4A5551; max-width: 680px" data-t="intro"></p>
 </div>
 </section>
 
 <section>
-<div style="max-width: 1000px; margin: 0 auto; padding: 48px 32px 96px; display: flex; flex-direction: column; gap: 0">
-<div id="empty" style="display:none;border: 1px dashed #C9C4B8; border-radius: 6px; padding: 40px; text-align: center; color: #6B7470; font-size: 16px">First issue coming soon · 第一篇即將上線</div>
+<div style="max-width: 1000px; margin: 0 auto; padding: 40px 32px 32px">
+<div id="empty" style="display:none;border: 1px dashed #C9C4B8; border-radius: 6px; padding: 40px; text-align: center; color: #6B7470; font-size: 16px" data-t="empty"></div>
 <div id="posts"></div>
+<p style="margin: 24px 0 0; font-size: 13px; line-height: 1.7; color: #6B7470" data-t="disclaimer"></p>
 </div>
 </section>
 
-<footer style="background: #1F2A27; color: #C9CFCC">
+<footer style="background: #1F2A27; color: #C9CFCC; margin-top: 48px">
 <div style="max-width: 1000px; margin: 0 auto; padding: 32px; display: flex; flex-wrap: wrap; justify-content: space-between; gap: 12px; font-size: 14px">
 <div><span style="color: #FFFFFF; font-weight: 600">YUDY HOLDING LIMITED</span> · 宇鏑有限公司</div>
 <div>© 2026 YUDY HOLDING LIMITED</div>
 </div>
 </footer>
-
 </div>
 
 <script>
+const T={
+  en:{home:'← Home',eyebrow:'Daily Insights',title:'Aluminium & copper market report',
+      intro:'A daily report on aluminium, copper and freight, published each morning before 9:00 (Taipei time). Click a date to open the PDF.',
+      empty:'First issue coming soon',
+      disclaimer:'For general market information only. The market view in each report is the author’s personal opinion and does not constitute trading or investment advice.'},
+  zh:{home:'← 首頁',eyebrow:'每日資訊 Daily Insights',title:'鋁・銅市場速報',
+      intro:'每天早上 9 點前發布，整理鋁、銅與航運的重點市場資訊。點選日期即可開啟 PDF。',
+      empty:'第一篇即將上線',
+      disclaimer:'本頁內容僅供市場資訊參考。速報中的「市場觀察」為作者個人觀點，不構成任何交易或投資建議。'}
+};
 const esc=v=>String(v??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'})[c]);
+const ICON='<svg aria-hidden="true" width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="#A0703F" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" style="flex:none"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8z"></path><path d="M14 3v5h5"></path><path d="M9 13h6"></path><path d="M9 17h4"></path></svg>';
+const MON=['January','February','March','April','May','June','July','August','September','October','November','December'];
+let LIST=[];
+function render(L){
+  document.documentElement.lang=L==='zh'?'zh-Hant':'en';
+  document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[L][e.dataset.t]);
+  const key=L==='zh'?'tw':'en';
+  const items=LIST.filter(p=>p[key]&&/^insights\/[\w.-]+\.pdf$/.test(p[key].pdf));
+  document.getElementById('empty').style.display=items.length?'none':'block';
+  let html='',cur='';
+  for(const p of items){
+    const [y,m]=p.date.split('-');
+    const mk=L==='zh'?`${y} 年 ${+m} 月`:`${MON[+m-1].toUpperCase()} ${y}`;
+    if(mk!==cur){html+=`<div class="month">${mk}</div>`;cur=mk}
+    const e=p[key];
+    html+=`<a class="row" href="${esc(e.pdf)}" target="_blank" rel="noopener">${ICON}
+<div style="flex:1 1 auto;min-width:0;display:flex;flex-direction:column;gap:4px">
+<div style="font-family:'Cormorant Garamond','Noto Serif TC',serif;font-size:26px;font-weight:700;color:#3D5E54;line-height:1.2">${esc(e.label)}</div>
+<div style="font-size:14px;color:#6B7470;line-height:1.5">${esc(e.headline)}</div></div>
+<span class="pdfbtn" style="flex:none;font-size:13px;font-weight:600;color:#3D5E54;border:1px solid #3D5E54;border-radius:999px;padding:6px 14px">PDF ↗</span></a>`;
+  }
+  document.getElementById('posts').innerHTML=html;
+  [['btnEn','en'],['btnZh','zh']].forEach(([id,l])=>{const b=document.getElementById(id);const on=l===L;b.style.background=on?'#3D5E54':'#fff';b.style.color=on?'#fff':'#3D5E54';b.setAttribute('aria-pressed',on)});
+  try{localStorage.setItem('lang',L)}catch(e){}
+}
+let L0='zh';try{L0=localStorage.getItem('lang')||((navigator.language||'').startsWith('zh')?'zh':'en')}catch(e){}
+document.getElementById('btnEn').onclick=()=>render('en');
+document.getElementById('btnZh').onclick=()=>render('zh');
+render(L0);
 fetch('insights.json',{cache:'no-store'}).then(r=>r.json()).then(list=>{
-  list=list.filter(p=>/^https?:\/\//.test(p.url)).sort((a,b)=>b.date.localeCompare(a.date));
-  if(!list.length){document.getElementById('empty').style.display='block';return}
-  document.getElementById('posts').innerHTML=list.map(p=>`<article style="border-bottom: 1px solid #E4E1DA; padding: 28px 0; display: flex; flex-wrap: wrap; gap: 12px 32px; align-items: baseline">
-<div style="flex: 0 0 120px; font-size: 14px; font-weight: 600; color: #8A5E34">${esc(p.date)}</div>
-<div style="flex: 999 1 400px; min-width: 0; display: flex; flex-direction: column; gap: 8px">
-<h2 style="margin: 0; font-size: 21px; font-weight: 600; line-height: 1.4"><a href="${esc(p.url)}" target="_blank" rel="noopener" style="color: #1F2A27; text-decoration: none">${esc(p.title)}</a></h2>
-<p style="margin: 0; font-size: 15px; line-height: 1.65; color: #4A5551">${esc(p.summary)}</p>
-<a href="${esc(p.url)}" target="_blank" rel="noopener" style="font-size: 14px; font-weight: 600; color: #3D5E54">Read more 閱讀全文 →</a>
-</div>
-</article>`).join('');
-}).catch(()=>document.getElementById('empty').style.display='block');
+  LIST=(Array.isArray(list)?list:[]).filter(p=>/^\d{4}-\d{2}-\d{2}$/.test(p.date)).sort((a,b)=>b.date.localeCompare(a.date));
+  render(document.documentElement.lang==='en'?'en':'zh');
+}).catch(()=>{});
 </script>
 </body>
 </html>

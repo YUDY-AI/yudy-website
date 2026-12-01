@@ -1,1 +1,15 @@
-[]
+[
+  {
+    "date": "2026-12-01",
+    "tw": {
+      "label": "2026.12.01（二）",
+      "headline": "鋁價低檔持穩、軋空落幕；銅價創 15 年最差單月，基本金屬月底仍偏弱",
+      "pdf": "insights/2026-12-01-tw.pdf"
+    },
+    "en": {
+      "label": "1 Dec 2026 (Tue)",
+      "headline": "Aluminium steadies at the lows as the squeeze ends; copper posts its worst month in 15 years",
+      "pdf": "insights/2026-12-01-en.pdf"
+    }
+  }
+]
