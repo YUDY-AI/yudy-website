@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>YUDY Holding Limited 宇鏑有限公司 | Aluminium &amp; Recyclables Trading</title>
-<meta name="description" content="YUDY Holding Limited (宇鏑有限公司), Taiwan: trading of aluminium ingots, A356 rims, aluminium scrap and plastic scrap.">
+<meta name="description" content="YUDY Holding Limited (宇鏑有限公司), Taiwan: trading of aluminium ingots, A356 rims, aluminium scrap, plastic scrap and PET chips. Metallurgy expertise behind every trade.">
 <link rel="icon" href="logo.png">
 
 <link rel="preconnect" href="https://fonts.googleapis.com">
@@ -18,7 +18,6 @@ a{color:#3D5E54}a:hover{color:#2A4139}
 
 </head>
 <body>
-
 <div style="font-family: Inter, 'Noto Sans TC', sans-serif; color: #1F2A27; background: #FBFAF7; min-height: 100vh">
 
 <header style="background: #FFFFFF; border-bottom: 1px solid #E4E1DA">
@@ -56,7 +55,7 @@ a{color:#3D5E54}a:hover{color:#2A4139}
 <div style="font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: #8A5E34; font-weight: 600"><span data-t="prodEyebrow"></span></div>
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif TC', serif; font-weight: 700; font-size: 44px; color: #1F2A27"><span data-t="prodTitle"></span></h2>
 </div>
-<div id="prodGrid" style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px">
+<div style="display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 24px" id="loop-products">
 
 </div>
 </div>
@@ -67,21 +66,37 @@ a{color:#3D5E54}a:hover{color:#2A4139}
 <div style="display: flex; flex-direction: column; gap: 12px">
 <div style="font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: #E3C9A4; font-weight: 600"><span data-t="aboutEyebrow"></span></div>
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif TC', serif; font-weight: 700; font-size: 44px; line-height: 1.1; color: #FFFFFF"><span data-t="aboutTitle"></span></h2>
+<p style="margin: 4px 0 0; font-family: 'Cormorant Garamond', 'Noto Serif TC', serif; font-style: italic; font-size: 24px; line-height: 1.3; color: #E3C9A4"><span data-t="heroTitle"></span></p>
 </div>
 <div style="display: flex; flex-direction: column; gap: 18px; font-size: 17px; line-height: 1.75">
 <p style="margin: 0"><span data-t="about1"></span></p>
 <p style="margin: 0"><span data-t="about2"></span></p>
+<p style="margin: 0"><span data-t="about3"></span></p>
+<p style="margin: 0"><span data-t="about4"></span></p>
 </div>
 </div>
 </section>
 
+<section id="footprint" style="background: #FFFFFF; border-bottom: 1px solid #E4E1DA">
+<div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 32px">
+<div style="display: flex; flex-direction: column; gap: 12px">
+<div style="font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: #8A5E34; font-weight: 600"><span data-t="mapEyebrow"></span></div>
+<h2 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif TC', serif; font-weight: 700; font-size: 44px; color: #1F2A27"><span data-t="mapTitle"></span></h2>
+</div>
+<img src="footprint-map.svg" alt="World map of countries YUDY has traded with" style="width: 100%; height: auto; display: block">
+<div style="display: flex; flex-wrap: wrap; gap: 10px; align-items: center">
+<span style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: #F6EFE5; color: #5E3F22; font-size: 14px; font-weight: 600"><span style="width: 10px; height: 10px; border-radius: 50%; background: #A0703F"></span><span data-t="mapHq"></span></span>
+<span id="loop-countries" style="display: contents"></span>
+</div>
+</div>
+</section>
 <section id="process" style="background: #FFFFFF">
 <div style="max-width: 1200px; margin: 0 auto; padding: 88px 32px; display: flex; flex-direction: column; gap: 40px">
 <div style="display: flex; flex-direction: column; gap: 12px">
 <div style="font-size: 13px; letter-spacing: 0.18em; text-transform: uppercase; color: #8A5E34; font-weight: 600"><span data-t="procEyebrow"></span></div>
 <h2 style="margin: 0; font-family: 'Cormorant Garamond', 'Noto Serif TC', serif; font-weight: 700; font-size: 44px; color: #1F2A27"><span data-t="procTitle"></span></h2>
 </div>
-<ol id="stepList" style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px">
+<ol style="list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 32px" id="loop-steps">
 
 </ol>
 <div style="background: #F6EFE5; border: 1px solid #E3C9A4; border-radius: 6px; padding: 22px 26px; display: flex; gap: 16px; align-items: flex-start">
@@ -118,82 +133,97 @@ const T = {
       en: {
         navProducts: 'Products', navAbout: 'About', navProcess: 'How we work', navInsights: 'Daily Insights', navContact: 'Contact',
         eyebrow: 'Non-ferrous metals & recyclables · Taiwan',
-        heroTitle: 'Reliable trading of aluminium and recyclable materials',
-        heroText: 'YUDY Holding Limited connects qualified suppliers and buyers of aluminium ingots, A356 rims, aluminium scrap and plastic scrap, with clear contracts, documented loading and secure payment.',
+        heroTitle: 'Metallurgy expertise behind every trade',
+        heroText: 'YUDY Holding Limited connects qualified suppliers and buyers of aluminium ingots, A356 rims, aluminium scrap, plastic scrap and PET chips, with clear contracts, documented loading and flexible, secure payment.',
         ctaPrimary: 'Send an enquiry', ctaSecondary: 'View products',
         prodEyebrow: 'Products', prodTitle: 'What we trade',
-        aboutEyebrow: 'About us', aboutTitle: 'A Taiwan trading company built on trust',
-        about1: 'Founded in 2024 and based in New Taipei City, YUDY Holding Limited trades non-ferrous metals and recyclable materials between Europe, Africa and Asia.',
+        aboutEyebrow: 'About us', aboutTitle: 'A Taiwan trading company built on trust and expertise', aboutTag: 'Metallurgy expertise behind every trade',
+        about1: 'Trading since 2019, YUDY Holding Limited is based in Taipei City and trades non-ferrous metals and recyclable materials with partners in more than 20 countries worldwide.',
         about2: 'We handle each shipment from contract to delivery: specifications, loading inspection, shipping documents and payment, so both sides know exactly what they are getting.',
+        mapEyebrow: 'Where we trade', mapTitle: 'Our trading footprint', mapHq: 'Taiwan (HQ)',
+        about3: 'Our founder, Peter, comes from an engineering background in extractive metallurgy, specialising in hydrometallurgy, including solvent extraction and ion exchange. His project experience includes recovering neodymium from rare-earth magnets and recovering lithium, cobalt, nickel and manganese from lithium-ion batteries.',
+        about4: 'Our strength lies in bridging scrap yards and smelters. Drawing on this metallurgical expertise, we translate a material\u2019s impurity profile into its expected recovery rate, helping both sides agree on a fair value.',
         procEyebrow: 'Process', procTitle: 'How we work',
         safeTitle: 'Payment security notice',
         safeText: 'YUDY will never change its bank account details by email alone. If you receive a message asking you to pay a different account, please confirm with us by phone or video call before making any payment.',
         contactEyebrow: 'Contact', contactTitle: 'Let’s talk about your next shipment',
         contactText: 'Tell us the material, grade, quantity and destination port, and we will reply with availability and terms.',
-        footerAddr: 'New Taipei City, Taiwan'
+        footerAddr: 'Taipei, Taiwan'
       },
       zh: {
         navProducts: '產品', navAbout: '關於我們', navProcess: '交易流程', navInsights: '每日資訊', navContact: '聯絡我們',
         eyebrow: '非鐵金屬與再生資源 · 台灣',
-        heroTitle: '值得信賴的鋁材與再生資源貿易夥伴',
-        heroText: '宇鏑有限公司媒合鋁錠、A356 鋁輪圈、廢鋁及廢塑料的優質供應商與買家，以清楚的合約、完整的裝櫃紀錄與安全的付款流程，讓每一筆交易都安心。',
+        heroTitle: '每一筆交易，都有冶金專業把關',
+        heroText: '宇鏑有限公司媒合鋁錠、A356 鋁輪圈、廢鋁、廢塑料及 PET 切片的優質供應商與買家，以清楚的合約、完整的裝櫃紀錄與多元安全的付款方式，讓每一筆交易都安心。',
         ctaPrimary: '來信詢價', ctaSecondary: '查看產品',
         prodEyebrow: '產品', prodTitle: '主要產品',
-        aboutEyebrow: '關於我們', aboutTitle: '以信任為本的台灣貿易公司',
-        about1: '宇鏑有限公司成立於 2024 年，位於新北市，從事歐洲、非洲與亞洲之間的非鐵金屬與再生資源貿易。',
+        aboutEyebrow: '關於我們', aboutTitle: '以信任和專業為本的台灣貿易公司', aboutTag: '每一筆交易，都有冶金專業把關',
+        about1: '自 2019 年起從事此業務，宇鏑有限公司位於台北市，與全球 20 多個國家的夥伴進行非鐵金屬與再生資源貿易。',
         about2: '從簽約到交貨，我們全程掌握每一批貨：規格確認、裝櫃檢驗、船務文件到付款，讓買賣雙方都清楚掌握交易內容。',
+        mapEyebrow: '交易足跡', mapTitle: '我們的貿易版圖', mapHq: '台灣（總部）',
+        about3: '創辦人 Peter 為工學院背景，主修金屬提煉，專長為濕法冶金中的溶劑萃取與離子交換。曾參與的專案包括稀土磁鐵中的金屬釹回收，以及鋰電池中鋰、鈷、鎳、錳的回收等。',
+        about4: '我們的優勢在於協助廢料廠與熔煉廠之間的對接。憑藉冶金專業，我們能將原料的雜質含量換算為預期回收率，協助買賣雙方取得合理的價格共識。',
         procEyebrow: '流程', procTitle: '交易流程',
         safeTitle: '付款安全提醒',
         safeText: '宇鏑絕不會僅以電子郵件通知變更收款帳戶。若您收到要求匯款至其他帳戶的訊息，請先以電話或視訊與我們確認後再付款。',
         contactEyebrow: '聯絡我們', contactTitle: '歡迎洽談您的下一批貨',
         contactText: '請告訴我們品項、等級、數量與目的港，我們會回覆供貨情況與交易條件。',
-        footerAddr: '台灣 新北市'
+        footerAddr: '台灣 台北'
       }
     };
     const P = {
       en: [
-        { num: '01', name: 'Aluminium Ingots', sub: 'Primary & secondary', desc: 'Ingots supplied to agreed chemical composition, with mill or lab certificates on request.' },
+        { num: '01', name: 'Aluminium Ingots', sub: 'Primary & secondary', desc: 'Grades include A00, ADC12, AK5M2 and 96% / 98% aluminium ingots, supplied to agreed chemical composition, with mill or lab certificates on request.' },
         { num: '02', name: 'A356 Rims', sub: 'Aluminium alloy wheels', desc: 'Used A356 alloy wheels, sorted to agreed condition and attachment limits.' },
-        { num: '03', name: 'Aluminium Scrap', sub: 'Various grades', desc: 'Scrap sourced and graded to agreed specifications, with loading photos for every container.' },
-        { num: '04', name: 'Plastic Scrap', sub: 'Recyclable plastics', desc: 'Recyclable plastic scrap supplied to agreed type, grade and packing.' }
+        { num: '03', name: 'Aluminium Scrap', sub: 'Various grades', desc: 'Grades include Tense, Taint/Tabor, Pucks, Zorba and Fins, graded to agreed (ISRI) specifications, with loading photos for every container.' },
+        { num: '04', name: 'Plastic Scrap', sub: 'Recyclable plastics', desc: 'Types include LDPE film, PLA, SGP, PC, ABS and PCTG, supplied to agreed type, grade and packing.' },
+        { num: '05', name: 'PET Chips', sub: 'Virgin / Recycled', desc: 'Virgin and recycled PET chips in bottle grade and yarn grade, supplied to agreed viscosity and packing.' }
       ],
       zh: [
-        { num: '01', name: '鋁錠', sub: '原生鋁錠與再生鋁錠', desc: '依約定化學成分供貨，可依需求提供原廠或實驗室分析證明。' },
+        { num: '01', name: '鋁錠', sub: '原生鋁錠與再生鋁錠', desc: '等級包括 A00、ADC12、AK5M2 及 96%、98% 鋁錠，依約定化學成分供貨，可依需求提供原廠或實驗室分析證明。' },
         { num: '02', name: 'A356 鋁輪圈', sub: '鋁合金輪圈', desc: '二手 A356 鋁合金輪圈，依約定的狀況與附著物標準分類。' },
-        { num: '03', name: '廢鋁', sub: '多種等級', desc: '依約定規格採購與分級，每一櫃皆附裝櫃照片。' },
-        { num: '04', name: '廢塑料', sub: '可回收塑料', desc: '依約定的材質、等級與包裝提供可回收廢塑料。' }
+        { num: '03', name: '廢鋁', sub: '多種等級', desc: '等級包括 Tense、Taint/Tabor、Pucks、Zorba 及 Fins，依約定（ISRI）規格分級，每一櫃皆附裝櫃照片。' },
+        { num: '04', name: '廢塑料', sub: '可回收塑料', desc: '材質包括 LDPE 膜料、PLA、SGP、PC、ABS 及 PCTG，依約定的材質、等級與包裝供貨。' },
+        { num: '05', name: 'PET 切片', sub: '原生／再生', desc: '原生及再生 PET 切片，包括瓶級與紡絲級，依約定黏度與包裝供貨。' }
       ]
+    };
+    const C = {
+      en: ['China','Japan','South Korea','Philippines','Vietnam','Thailand','India','Pakistan','Jordan','Saudi Arabia','United Kingdom','France','Spain','South Africa','Brazil','United States','Canada','Australia','Malaysia','Namibia','Ethiopia'],
+      zh: ['中國','日本','韓國','菲律賓','越南','泰國','印度','巴基斯坦','約旦','沙烏地阿拉伯','英國','法國','西班牙','南非','巴西','美國','加拿大','澳洲','馬來西亞','納米比亞','衣索比亞']
     };
     const S = {
       en: [
         { num: 'Step 1', title: 'Contract', desc: 'Specifications, quantity, price, trade terms and payment terms agreed in a signed sales contract.' },
-        { num: 'Step 2', title: 'Loading & inspection', desc: 'Each container is photographed during loading, with container and seal numbers recorded.' },
+        { num: 'Step 2', title: 'Loading & inspection', desc: 'Each container is photographed during loading, with container and seal numbers recorded. Buyers are always welcome to send their own inspector to supervise loading.' },
         { num: 'Step 3', title: 'Shipping documents', desc: 'Commercial invoice, packing list and bill of lading prepared and checked before release.' },
-        { num: 'Step 4', title: 'Payment & delivery', desc: 'T/T or L/C payment as agreed, with documents released according to the contract.' }
+        { num: 'Step 4', title: 'Flexible payment', desc: 'Multiple payment options to suit each buyer, including T/T, L/C and CAD (cash against documents), with documents released according to the contract.' }
       ],
       zh: [
         { num: '步驟 1', title: '簽訂合約', desc: '規格、數量、價格、貿易條件與付款條件，皆明訂於雙方簽署的銷售合約。' },
-        { num: '步驟 2', title: '裝櫃檢驗', desc: '每一櫃裝櫃過程拍照存證，並記錄櫃號與封條號碼。' },
+        { num: '步驟 2', title: '裝櫃檢驗', desc: '每一櫃裝櫃過程拍照存證，並記錄櫃號與封條號碼。凡向本公司購買的貨物，皆歡迎買家派員到場監裝。' },
         { num: '步驟 3', title: '船務文件', desc: '商業發票、裝箱單與提單，確認無誤後才放單。' },
-        { num: '步驟 4', title: '付款與交貨', desc: '依約以 T/T 或 L/C 付款，並依合約放行文件。' }
+        { num: '步驟 4', title: '多元付款', desc: '提供多種付款方式，包括 T/T 電匯、L/C 信用狀及 CAD 付款交單，依合約放行文件。' }
       ]
     };
     
-const PT=p=>`<article style="background: #FFFFFF; border: 1px solid #E4E1DA; border-radius: 6px; padding: 32px 28px; display: flex; flex-direction: column; gap: 14px">
+const TPL_products=p=>`<article style="background: #FFFFFF; border: 1px solid #E4E1DA; border-radius: 6px; padding: 32px 28px; display: flex; flex-direction: column; gap: 14px">
 <div style="font-family: 'Cormorant Garamond', serif; font-size: 40px; font-weight: 700; color: #A0703F; line-height: 1">${p.num}</div>
 <h3 style="margin: 0; font-size: 20px; font-weight: 600; color: #3D5E54">${p.name}</h3>
 <div style="font-size: 14px; color: #6B7470">${p.sub}</div>
 <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5551">${p.desc}</p>
-</article>`, ST=s=>`<li style="border-top: 2px solid #3D5E54; padding-top: 20px; display: flex; flex-direction: column; gap: 10px">
+</article>`;
+const TPL_countries=c=>`<span style="display: inline-flex; align-items: center; gap: 8px; padding: 8px 14px; border-radius: 999px; background: #EEF3F1; color: #2A4139; font-size: 14px"><span style="width: 8px; height: 8px; border-radius: 50%; background: #3D5E54"></span>${c}</span>`;
+const TPL_steps=s=>`<li style="border-top: 2px solid #3D5E54; padding-top: 20px; display: flex; flex-direction: column; gap: 10px">
 <div style="font-size: 13px; font-weight: 600; color: #8A5E34">${s.num}</div>
 <h3 style="margin: 0; font-size: 19px; font-weight: 600; color: #1F2A27">${s.title}</h3>
 <p style="margin: 0; font-size: 15px; line-height: 1.6; color: #4A5551">${s.desc}</p>
 </li>`;
+
+const D={products:P,steps:S,countries:C};
 function render(L){
   document.documentElement.lang = L==='zh'?'zh-Hant':'en';
   document.querySelectorAll('[data-t]').forEach(e=>e.textContent=T[L][e.dataset.t]);
-  document.getElementById('prodGrid').innerHTML=P[L].map(PT).join('');
-  document.getElementById('stepList').innerHTML=S[L].map(ST).join('');
+  document.getElementById('loop-products').innerHTML=D.products[L].map(TPL_products).join('');document.getElementById('loop-countries').innerHTML=D.countries[L].map(TPL_countries).join('');document.getElementById('loop-steps').innerHTML=D.steps[L].map(TPL_steps).join('');
   [['btnEn','en'],['btnZh','zh']].forEach(([id,l])=>{const b=document.getElementById(id);const on=l===L;b.style.background=on?'#3D5E54':'#fff';b.style.color=on?'#fff':'#3D5E54';b.setAttribute('aria-pressed',on)});
   try{localStorage.setItem('lang',L)}catch(e){}
 }
