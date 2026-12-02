@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-02",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.02（三）",
+      "headline": "鋁價反彈站回 2,820、油價急漲逾 4%；美元創 20 個月新高，金屬反彈力道待確認",
+      "pdf": "insights/2026-12-02-tw.pdf"
+    },
+    "en": {
+      "label": "2 Dec 2026 (Wed)",
+      "headline": "Aluminium climbs back above 2,820 and oil jumps over 4%; the dollar hits a 20-month high as metals' rebound awaits confirmation",
+      "pdf": "insights/2026-12-02-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-01",
     "consultant": true,
     "tw": {
