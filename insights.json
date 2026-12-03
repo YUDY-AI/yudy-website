@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-03",
+    "consultant": false,
+    "tw": {
+      "label": "2026.12.03（四）",
+      "headline": "銅價連兩日反彈站上 12,300、鋁價回升至 2,840；美元逼近 105，荷莫茲風險撐住油價",
+      "pdf": "insights/2026-12-03-tw.pdf"
+    },
+    "en": {
+      "label": "3 Dec 2026 (Thu)",
+      "headline": "Copper extends its rebound above 12,300 and aluminium recovers to 2,840; the dollar nears 105 as Hormuz risk keeps oil firm",
+      "pdf": "insights/2026-12-03-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-02",
     "consultant": true,
     "tw": {
