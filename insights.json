@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-04",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.04（五）",
+      "headline": "鋁價回落至 2,828、結束兩連漲；銅價三連漲一度站上 12,500，美元升破 105",
+      "pdf": "insights/2026-12-04-tw.pdf"
+    },
+    "en": {
+      "label": "4 Dec 2026 (Fri)",
+      "headline": "Aluminium slips to 2,828, ending a two-day rise; copper gains for a third day and briefly tops 12,500 as the dollar breaks 105",
+      "pdf": "insights/2026-12-04-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-03",
     "consultant": true,
     "tw": {
