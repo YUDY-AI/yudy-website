@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-07",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.07（一）",
+      "headline": "鋁價週線止跌、近月逆價差擴至約 156 美元；非農意外負成長，銅價盤中急跌後收斂",
+      "pdf": "insights/2026-12-07-tw.pdf"
+    },
+    "en": {
+      "label": "7 Dec 2026 (Mon)",
+      "headline": "Aluminium ends a four-week slide as the nearby backwardation widens to about US$156; copper recovers from a sharp intraday drop after a surprise fall in US payrolls",
+      "pdf": "insights/2026-12-07-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-04",
     "consultant": true,
     "tw": {
