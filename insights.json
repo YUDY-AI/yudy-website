@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-08",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.08（二）",
+      "headline": "鋁價單日重挫逾 2%、回吐上週漲幅；倫敦銅隨科技股走弱、上海實貨仍緊，市場靜待週三聯準會",
+      "pdf": "insights/2026-12-08-tw.pdf"
+    },
+    "en": {
+      "label": "8 Dec 2026 (Tue)",
+      "headline": "Aluminium drops more than 2%, giving back last week's gains; London copper follows tech stocks lower while Shanghai stays tight ahead of the Fed",
+      "pdf": "insights/2026-12-08-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-07",
     "consultant": true,
     "tw": {
