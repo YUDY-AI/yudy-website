@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-09",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.09（三）",
+      "headline": "鋁價急跌後小幅回穩、滬鋁探年內新低；中國 11 月銅進口創近兩年新高，市場靜待聯準會決議",
+      "pdf": "insights/2026-12-09-tw.pdf"
+    },
+    "en": {
+      "label": "9 Dec 2026 (Wed)",
+      "headline": "Aluminium steadies after a sharp drop as Shanghai hits a year low; China's November copper imports reach a near two-year high ahead of the Fed",
+      "pdf": "insights/2026-12-09-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-08",
     "consultant": true,
     "tw": {
