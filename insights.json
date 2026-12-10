@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-10",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.10（四）",
+      "headline": "聯準會升息一碼、靴子落地；鋁價小幅回升守住 2,800，銅價連兩日走高、中美庫存分化擴大",
+      "pdf": "insights/2026-12-10-tw.pdf"
+    },
+    "en": {
+      "label": "10 Dec 2026 (Thu)",
+      "headline": "The Fed hikes by a quarter point; aluminium edges up and holds US$2,800 while copper rises for a second day as the US–China stock gap widens",
+      "pdf": "insights/2026-12-10-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-09",
     "consultant": true,
     "tw": {
