@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-11",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.11（五）",
+      "headline": "升息後美元創波段新高、美股重挫；鋁跌至兩週低點，銅回吐 2.1% 至 12,100 附近",
+      "pdf": "insights/2026-12-11-tw.pdf"
+    },
+    "en": {
+      "label": "11 Dec 2026 (Fri)",
+      "headline": "The dollar hits a new high after the Fed hike and stocks slump; aluminium falls to a two-week low and copper gives back 2.1% to around US$12,100",
+      "pdf": "insights/2026-12-11-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-10",
     "consultant": true,
     "tw": {
