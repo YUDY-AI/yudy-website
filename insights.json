@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-14",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.14（一）",
+      "headline": "升息後美元創 21 個月高；鋁價連五黑跌至本波新低，銅價失守 12,000 美元",
+      "pdf": "insights/2026-12-14-tw.pdf"
+    },
+    "en": {
+      "label": "14 Dec 2026 (Mon)",
+      "headline": "The dollar hits a 21-month high after the Fed hike; aluminium posts a fifth bearish day to a new low and copper slips below US$12,000",
+      "pdf": "insights/2026-12-14-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-11",
     "consultant": true,
     "tw": {
