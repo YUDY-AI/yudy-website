@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-15",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.15（二）",
+      "headline": "鋁價連三跌至 2,703 本波新低、近月擠倉再起；銅價跌 2.4% 至三週低點，美元守在 21 個月高檔",
+      "pdf": "insights/2026-12-15-tw.pdf"
+    },
+    "en": {
+      "label": "15 Dec 2026 (Tue)",
+      "headline": "Aluminium falls for a third day to a new low of US$2,703 as the nearby squeeze returns; copper drops 2.4% to a three-week low while the dollar holds near a 21-month high",
+      "pdf": "insights/2026-12-15-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-14",
     "consultant": true,
     "tw": {
