@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-17",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.17（四）",
+      "headline": "鋁價連五跌但跌幅收斂、12 月合約到期擠倉落幕；銅自一年低點反彈，美元觸及 21 個月高點",
+      "pdf": "insights/2026-12-17-tw.pdf"
+    },
+    "en": {
+      "label": "17 Dec 2026 (Thu)",
+      "headline": "Aluminium falls for a fifth day but losses narrow as the December squeeze ends; copper rebounds from a one-year low while the dollar hits a 21-month high",
+      "pdf": "insights/2026-12-17-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-16",
     "consultant": true,
     "tw": {
