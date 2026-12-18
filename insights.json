@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-18",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.18（五）",
+      "headline": "空頭回補帶動基本金屬反彈：鋁止住五連跌、銅單日漲 2.7% 逼近 12,000；泰國擬對廢鋁廢銅課 50% 出口稅",
+      "pdf": "insights/2026-12-18-tw.pdf"
+    },
+    "en": {
+      "label": "18 Dec 2026 (Fri)",
+      "headline": "Short covering lifts base metals: aluminium ends a five-day fall and copper gains 2.7% towards US$12,000; Thailand plans a 50% scrap export duty",
+      "pdf": "insights/2026-12-18-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-17",
     "consultant": true,
     "tw": {
