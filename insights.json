@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-21",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.21（一）",
+      "headline": "鋁價連兩日回升、擠倉壓力緩解；智利 Los Bronces 停工、荷姆茲再傳油輪觸雷，耶誕短週觀望",
+      "pdf": "insights/2026-12-21-tw.pdf"
+    },
+    "en": {
+      "label": "21 Dec 2026 (Mon)",
+      "headline": "Aluminium rises for a second day as the squeeze eases; Chile halts Los Bronces and new tanker incidents hit Hormuz ahead of a quiet Christmas week",
+      "pdf": "insights/2026-12-21-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-18",
     "consultant": true,
     "tw": {
