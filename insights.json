@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-23",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.23（三）",
+      "headline": "銅價跌回 1.2 萬美元以下、鋁守 2,700 附近；歐盟傳重提廢鋁出口稅，波灣攻擊擴大推升油價",
+      "pdf": "insights/2026-12-23-tw.pdf"
+    },
+    "en": {
+      "label": "23 Dec 2026 (Wed)",
+      "headline": "Copper slips back below US$12,000 as aluminium holds near 2,700; EU scrap-export duty talk returns and wider Gulf attacks lift oil",
+      "pdf": "insights/2026-12-23-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-22",
     "consultant": true,
     "tw": {
