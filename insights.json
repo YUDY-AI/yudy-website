@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-24",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.24（四）",
+      "headline": "鋁價跌至近 15 個月低點、近月偏緊退場；銅在 11,900 拉鋸，美國核心通膨升至三年高點",
+      "pdf": "insights/2026-12-24-tw.pdf"
+    },
+    "en": {
+      "label": "24 Dec 2026 (Thu)",
+      "headline": "Aluminium falls to a near 15-month low as nearby tightness fades; copper churns around US$11,900 while US core inflation hits a three-year high",
+      "pdf": "insights/2026-12-24-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-23",
     "consultant": true,
     "tw": {
