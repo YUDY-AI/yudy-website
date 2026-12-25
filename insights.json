@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-25",
+    "consultant": false,
+    "tw": {
+      "label": "2026.12.25（五）",
+      "headline": "鋁價再創本波新低、LME 第四度限制逆價差；銅因智利 Los Bronces 停工延長站回 12,000 美元",
+      "pdf": "insights/2026-12-25-tw.pdf"
+    },
+    "en": {
+      "label": "25 Dec 2026 (Fri)",
+      "headline": "Aluminium sets a fresh low as the LME caps backwardation for a fourth time; copper regains US$12,000 on the extended Los Bronces shutdown",
+      "pdf": "insights/2026-12-25-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-24",
     "consultant": true,
     "tw": {
