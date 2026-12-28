@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-28",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.28（週一）",
+      "headline": "鋁價連四跌、放量跌破 2,650 美元；銅守在 12,000 美元附近，年底前看關稅與晶片法案",
+      "pdf": "insights/2026-12-28-tw.pdf"
+    },
+    "en": {
+      "label": "28 Dec 2026 (Mon)",
+      "headline": "Aluminium breaks below US$2,650 after four straight falls; copper holds near US$12,000 ahead of 1 January deadlines",
+      "pdf": "insights/2026-12-28-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-25",
     "consultant": false,
     "tw": {
