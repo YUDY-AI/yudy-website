@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-29",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.29（週二）",
+      "headline": "LME 今日復市、近月新規首日上路：鋁守在本波低檔 2,610 美元；銅價衝高回落，中國現貨升水開始鬆動",
+      "pdf": "insights/2026-12-29-tw.pdf"
+    },
+    "en": {
+      "label": "29 Dec 2026 (Tue)",
+      "headline": "LME reopens under new nearby-spread rules: aluminium holds at its US$2,610 low; copper fades after a spike as China's spot premiums start to soften",
+      "pdf": "insights/2026-12-29-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-28",
     "consultant": true,
     "tw": {
