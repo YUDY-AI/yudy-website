@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-30",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.30（週三）",
+      "headline": "鋁價連五跌、創 18 個月新低，日本首季溢價腰斬至 125 美元；銅價跌破 12,000 美元，中國現貨升水快速回落",
+      "pdf": "insights/2026-12-30-tw.pdf"
+    },
+    "en": {
+      "label": "30 Dec 2026 (Wed)",
+      "headline": "Aluminium falls for a fifth session to an 18-month low as Japan's Q1 premium is halved to US$125; copper slips below US$12,000 as China's spot premiums ease",
+      "pdf": "insights/2026-12-30-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-29",
     "consultant": true,
     "tw": {
