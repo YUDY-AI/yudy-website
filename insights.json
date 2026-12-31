@@ -1,5 +1,19 @@
 [
   {
+    "date": "2026-12-31",
+    "consultant": true,
+    "tw": {
+      "label": "2026.12.31（週四）",
+      "headline": "鋁價連六跌逼近 2,500 美元，中東大廠全面復產；銅價逆勢站回 12,000 美元，美國精煉銅關稅仍未定案",
+      "pdf": "insights/2026-12-31-tw.pdf"
+    },
+    "en": {
+      "label": "31 Dec 2026 (Thu)",
+      "headline": "Aluminium falls for a sixth session towards US$2,500 as a major Gulf smelter returns in full; copper climbs back above US$12,000 with the US refined-copper tariff still undecided",
+      "pdf": "insights/2026-12-31-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-30",
     "consultant": true,
     "tw": {
