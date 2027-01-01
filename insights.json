@@ -1,5 +1,19 @@
 [
   {
+    "date": "2027-01-01",
+    "consultant": false,
+    "tw": {
+      "label": "2027.01.01（週五）",
+      "headline": "美國精煉銅關稅 1/1 上路，銅價盤中飆近一成後收漲約 4%；鋁價連七跌、首度跌破 2,500 美元",
+      "pdf": "insights/2027-01-01-tw.pdf"
+    },
+    "en": {
+      "label": "1 Jan 2027 (Fri)",
+      "headline": "Copper jumps almost 10% intraday and closes about 4% higher as the US refined-copper tariff takes effect; aluminium falls for a seventh session, below US$2,500",
+      "pdf": "insights/2027-01-01-en.pdf"
+    }
+  },
+  {
     "date": "2026-12-31",
     "consultant": true,
     "tw": {
